@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Library Book Finder",
+  "description": "An intelligent library assistant that helps readers find books by describing what they want to read. The app provides book details, location, and availability, and includes a digital checkout system for tracking borrowed books.",
+  "requestFramePermissions": []
+}
